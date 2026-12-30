@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.vpnshare'
+    compileSdk 34
+    defaultConfig { applicationId 'com.vpnshare.pro'; minSdk 24; targetSdk 33; versionCode 1; versionName '1.0' }
+    compileOptions { encoding 'UTF-8' }
+}

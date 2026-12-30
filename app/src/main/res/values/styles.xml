@@ -1,0 +1,9 @@
+<resources>
+  <style name="Pink" parent="android:Theme.Material.Light.DarkActionBar">
+    <item name="android:colorPrimary">#FF1493</item>
+    <item name="android:colorPrimaryDark">#C9006B</item>
+    <item name="android:colorAccent">#FF1493</item>
+    <item name="android:windowBackground">@android:color/white</item>
+    <item name="android:navigationBarColor">#C9006B</item>
+  </style>
+</resources>
